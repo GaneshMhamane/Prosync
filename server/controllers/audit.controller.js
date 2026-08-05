@@ -7,7 +7,7 @@ const {
   filterAuditLogsByActionService,
   filterAuditLogsByDateService,
   deleteOldAuditLogsService,
-} = require("../temp_services/audit.service");
+} = require("../services/audit.service");
 
 // ================= CREATE AUDIT LOG =================
 

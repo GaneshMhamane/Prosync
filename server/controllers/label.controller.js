@@ -5,7 +5,7 @@ const {
   deleteLabelService,
   assignLabelToTaskService,
   removeLabelFromTaskService,
-} = require("../temp_services/label.service");
+} = require("../services/label.service");
 
 const createLabel = async (req, res, next) => {
   try {

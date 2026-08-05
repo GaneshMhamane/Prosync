@@ -4,7 +4,7 @@ const {
   getProjectByIdService,
   updateProjectService,
   archiveProjectService,
-} = require("../temp_services/project.service");
+} = require("../services/project.service");
 
 // ================= CREATE PROJECT =================
 

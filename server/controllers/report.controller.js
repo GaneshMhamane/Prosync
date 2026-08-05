@@ -3,7 +3,7 @@ const {
   taskStatusReportService,
   projectProgressReportService,
   recentTasksReportService,
-} = require("../temp_services/report.service");
+} = require("../services/report.service");
 
 // ================= DASHBOARD =================
 

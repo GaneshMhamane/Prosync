@@ -8,7 +8,7 @@ const {
   updateEventService,
   deleteEventService,
   getUpcomingEventsService,
-} = require("../temp_services/event.service");
+} = require("../services/event.service");
 
 // ================= CREATE EVENT =================
 

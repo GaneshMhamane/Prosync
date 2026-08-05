@@ -8,7 +8,7 @@ const {
   completeSprintService,
   addTasksToSprintService,
   removeTaskFromSprintService,
-} = require("../temp_services/sprint.service");
+} = require("../services/sprint.service");
 
 // ================= CREATE SPRINT =================
 

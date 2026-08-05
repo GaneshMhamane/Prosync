@@ -5,7 +5,7 @@ const {
   markAsReadService,
   markAllAsReadService,
   deleteNotificationService,
-} = require("../temp_services/notification.service");
+} = require("../services/notification.service");
 
 // ================= GET NOTIFICATIONS =================
 

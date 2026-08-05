@@ -3,7 +3,7 @@ const {
   getMembersService,
   updateRoleService,
   removeMemberService,
-} = require("../temp_services/team.service");
+} = require("../services/team.service");
 
 // ================= INVITE MEMBER =================
 

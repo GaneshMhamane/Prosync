@@ -4,7 +4,7 @@ const {
   getTaskByIdService,
   updateTaskService,
   archiveTaskService,
-} = require("../temp_services/task.service");
+} = require("../services/task.service");
 
 // ================= CREATE TASK =================
 

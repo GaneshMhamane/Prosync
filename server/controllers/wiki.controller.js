@@ -6,7 +6,7 @@ const {
   deleteWikiService,
   searchWikiService,
   getWikiTreeService,
-} = require("../temp_services/wiki.service");
+} = require("../services/wiki.service");
 
 // ================= CREATE WIKI =================
 

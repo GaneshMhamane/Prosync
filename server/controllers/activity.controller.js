@@ -2,7 +2,7 @@ const {
   getWorkspaceActivitiesService,
   getProjectActivitiesService,
   getTaskActivitiesService,
-} = require("../temp_services/activity.service");
+} = require("../services/activity.service");
 
 // ================= GET WORKSPACE ACTIVITIES =================
 

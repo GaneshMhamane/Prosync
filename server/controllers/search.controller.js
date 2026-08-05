@@ -1,4 +1,4 @@
-const { searchTasksService } = require("../temp_services/search.service");
+const { searchTasksService } = require("../services/search.service");
 
 const searchTasks = async (req, res, next) => {
   try {

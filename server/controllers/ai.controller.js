@@ -2,7 +2,7 @@ const {
   generateAIResponse,
   getAIHistoryService,
   deleteAIHistoryService,
-} = require("../temp_services/ai.service");
+} = require("../services/ai.service");
 
 // ================= DESCRIPTION =================
 

@@ -3,7 +3,7 @@ const {
   deleteSubtaskService,
   updateSubtaskStatusService,
   getTaskProgressService,
-} = require("../temp_services/subtask.service");
+} = require("../services/subtask.service");
 // Create
 const createSubtask = async (req, res, next) => {
   try {

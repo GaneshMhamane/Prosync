@@ -3,7 +3,7 @@ const {
   getCommentsByTaskService,
   updateCommentService,
   deleteCommentService,
-} = require("../temp_services/comment.service");
+} = require("../services/comment.service");
 
 // ================= CREATE COMMENT =================
 

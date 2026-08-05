@@ -4,7 +4,7 @@ const {
   getTasksByPriorityService,
   getOverdueTasksService,
   getProgressService,
-} = require("../temp_services/dashboard.service");
+} = require("../services/dashboard.service");
 
 // ================= DASHBOARD OVERVIEW =================
 

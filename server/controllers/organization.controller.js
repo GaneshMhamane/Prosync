@@ -10,7 +10,7 @@ const {
   transferOwnershipService,
   addWorkspaceService,
   removeWorkspaceService,
-} = require("../temp_services/organization.service");
+} = require("../services/organization.service");
 
 // ================= CREATE ORGANIZATION =================
 

@@ -6,7 +6,7 @@ const {
   getChatMessagesService,
   editMessageService,
   deleteMessageService,
-} = require("../temp_services/chat.service");
+} = require("../services/chat.service");
 
 // ================= CREATE DIRECT CHAT =================
 

@@ -5,7 +5,7 @@ const {
   updateAutomationService,
   deleteAutomationService,
   toggleAutomationService,
-} = require("../temp_services/automation.service");
+} = require("../services/automation.service");
 
 // ================= CREATE AUTOMATION =================
 

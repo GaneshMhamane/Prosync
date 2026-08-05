@@ -4,7 +4,7 @@ const {
   acceptInvitationService,
   rejectInvitationService,
   cancelInvitationService,
-} = require("../temp_services/invitation.service");
+} = require("../services/invitation.service");
 
 // ================= SEND INVITATION =================
 

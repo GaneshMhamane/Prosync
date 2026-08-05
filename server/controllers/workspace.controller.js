@@ -9,7 +9,7 @@ const {
   updateMemberRoleService,
   removeMemberService,
   transferOwnershipService,
-} = require("../temp_services/workspace.service");
+} = require("../services/workspace.service");
 
 // ================= CREATE WORKSPACE =================
 

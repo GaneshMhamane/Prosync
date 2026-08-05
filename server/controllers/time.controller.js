@@ -6,7 +6,7 @@ const {
   deleteTimeEntryService,
   getUserTimeHistoryService,
   getTaskTotalTimeService,
-} = require("../temp_services/time.service");
+} = require("../services/time.service");
 // Start Timer
 const startTimer = async (req, res, next) => {
   try {
