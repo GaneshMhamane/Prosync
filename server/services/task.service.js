@@ -1,5 +1,5 @@
 const Task = require("../models/Task");
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const ApiError = require("../utils/ApiError");
 
 // ================= CREATE TASK =================

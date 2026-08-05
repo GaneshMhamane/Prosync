@@ -1,6 +1,6 @@
 const AIAssistant = require("../models/AIAssistant");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const Task = require("../models/Task");
 const ApiError = require("../utils/ApiError");
 

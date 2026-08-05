@@ -1,6 +1,6 @@
 const Wiki = require("../models/Wiki");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const ApiError = require("../utils/ApiError");
 
 // ================= CREATE WIKI =================

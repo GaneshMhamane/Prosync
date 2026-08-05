@@ -1,6 +1,6 @@
 console.log("Dashboard routes loaded");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const Task = require("../models/Task");
 
 // ================= DASHBOARD OVERVIEW =================

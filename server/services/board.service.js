@@ -1,5 +1,5 @@
 const Board = require("../models/Board");
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const Task = require("../models/Task");
 const Workspace = require("../models/Workspace");
 const ApiError = require("../utils/ApiError");

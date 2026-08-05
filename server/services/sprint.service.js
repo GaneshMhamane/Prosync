@@ -1,7 +1,7 @@
 const Sprint = require("../models/Sprint");
 const Task = require("../models/Task");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const ApiError = require("../utils/ApiError");
 
 // ================= CREATE SPRINT =================

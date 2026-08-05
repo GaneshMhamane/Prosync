@@ -1,4 +1,4 @@
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const Workspace = require("../models/Workspace");
 const ApiError = require("../utils/ApiError");
 

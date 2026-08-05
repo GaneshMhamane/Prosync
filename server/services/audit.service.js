@@ -1,6 +1,6 @@
 const AuditLog = require("../models/AuditLog");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/teamProject");
+const Project = require("../models/Project");
 const Organization = require("../models/Organization");
 const ApiError = require("../utils/ApiError");
 
