@@ -1,6 +1,6 @@
 const AuditLog = require("../models/AuditLog");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const Organization = require("../models/Organization");
 const ApiError = require("../utils/ApiError");
 
@@ -22,7 +22,7 @@ const createAuditLogService = async (data) => {
 const getWorkspaceAuditLogsService = async (
   workspaceId,
   page = 1,
-  limit = 20
+  limit = 20,
 ) => {
   const workspace = await Workspace.findById(workspaceId);
 
@@ -54,11 +54,7 @@ const getWorkspaceAuditLogsService = async (
 
 // ================= GET USER LOGS =================
 
-const getUserAuditLogsService = async (
-  userId,
-  page = 1,
-  limit = 20
-) => {
+const getUserAuditLogsService = async (userId, page = 1, limit = 20) => {
   const skip = (page - 1) * limit;
 
   const logs = await AuditLog.find({
@@ -82,9 +78,7 @@ const getUserAuditLogsService = async (
 
 // ================= GET PROJECT LOGS =================
 
-const getProjectAuditLogsService = async (
-  projectId
-) => {
+const getProjectAuditLogsService = async (projectId) => {
   const project = await Project.findById(projectId);
 
   if (!project) {
@@ -100,17 +94,11 @@ const getProjectAuditLogsService = async (
 
 // ================= GET ORGANIZATION LOGS =================
 
-const getOrganizationAuditLogsService = async (
-  organizationId
-) => {
-  const organization =
-    await Organization.findById(organizationId);
+const getOrganizationAuditLogsService = async (organizationId) => {
+  const organization = await Organization.findById(organizationId);
 
   if (!organization) {
-    throw new ApiError(
-      404,
-      "Organization not found"
-    );
+    throw new ApiError(404, "Organization not found");
   }
 
   return AuditLog.find({
@@ -122,10 +110,7 @@ const getOrganizationAuditLogsService = async (
 
 // ================= FILTER BY ACTION =================
 
-const filterAuditLogsByActionService = async (
-  workspaceId,
-  action
-) => {
+const filterAuditLogsByActionService = async (workspaceId, action) => {
   return AuditLog.find({
     workspace: workspaceId,
     action,
@@ -139,7 +124,7 @@ const filterAuditLogsByActionService = async (
 const filterAuditLogsByDateService = async (
   workspaceId,
   startDate,
-  endDate
+  endDate,
 ) => {
   return AuditLog.find({
     workspace: workspaceId,
@@ -154,9 +139,7 @@ const filterAuditLogsByDateService = async (
 
 // ================= DELETE OLD LOGS =================
 
-const deleteOldAuditLogsService = async (
-  days = 90
-) => {
+const deleteOldAuditLogsService = async (days = 90) => {
   const cutoff = new Date();
 
   cutoff.setDate(cutoff.getDate() - days);

@@ -1,19 +1,12 @@
 const Automation = require("../models/Automation");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const ApiError = require("../utils/ApiError");
 
 // ================= CREATE AUTOMATION =================
 
 const createAutomationService = async (data, userId) => {
-  const {
-    name,
-    description,
-    workspace,
-    project,
-    trigger,
-    actions,
-  } = data;
+  const { name, description, workspace, project, trigger, actions } = data;
 
   const workspaceExists = await Workspace.findById(workspace);
 
@@ -72,10 +65,7 @@ const getAutomationByIdService = async (automationId) => {
 
 // ================= UPDATE AUTOMATION =================
 
-const updateAutomationService = async (
-  automationId,
-  data
-) => {
+const updateAutomationService = async (automationId, data) => {
   const automation = await Automation.findById(automationId);
 
   if (!automation) {

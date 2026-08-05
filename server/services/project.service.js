@@ -1,4 +1,4 @@
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const Workspace = require("../models/Workspace");
 const ApiError = require("../utils/ApiError");
 
@@ -38,14 +38,11 @@ const createProjectService = async (projectData, userId) => {
   }
 
   const member = existingWorkspace.members.find(
-    (m) => m.user.toString() === userId.toString()
+    (m) => m.user.toString() === userId.toString(),
   );
 
   if (!member) {
-    throw new ApiError(
-      403,
-      "Only workspace members can create projects"
-    );
+    throw new ApiError(403, "Only workspace members can create projects");
   }
 
   const project = await Project.create({
@@ -97,7 +94,7 @@ const getProjectByIdService = async (projectId, userId) => {
   }
 
   const member = project.members.find(
-    (m) => m.user._id.toString() === userId.toString()
+    (m) => m.user._id.toString() === userId.toString(),
   );
 
   if (!member) {

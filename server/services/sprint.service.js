@@ -1,20 +1,13 @@
 const Sprint = require("../models/Sprint");
 const Task = require("../models/Task");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const ApiError = require("../utils/ApiError");
 
 // ================= CREATE SPRINT =================
 
 const createSprintService = async (data, userId) => {
-  const {
-    workspace,
-    project,
-    name,
-    goal,
-    startDate,
-    endDate,
-  } = data;
+  const { workspace, project, name, goal, startDate, endDate } = data;
 
   const workspaceExists = await Workspace.findById(workspace);
 
@@ -78,11 +71,7 @@ const getSprintByIdService = async (sprintId) => {
 
 // ================= UPDATE SPRINT =================
 
-const updateSprintService = async (
-  sprintId,
-  data,
-  userId
-) => {
+const updateSprintService = async (sprintId, data, userId) => {
   const sprint = await Sprint.findById(sprintId);
 
   if (!sprint) {
@@ -90,10 +79,7 @@ const updateSprintService = async (
   }
 
   if (sprint.createdBy.toString() !== userId.toString()) {
-    throw new ApiError(
-      403,
-      "Only sprint creator can update sprint"
-    );
+    throw new ApiError(403, "Only sprint creator can update sprint");
   }
 
   Object.assign(sprint, data);
@@ -105,10 +91,7 @@ const updateSprintService = async (
 
 // ================= START SPRINT =================
 
-const startSprintService = async (
-  sprintId,
-  userId
-) => {
+const startSprintService = async (sprintId, userId) => {
   const sprint = await Sprint.findById(sprintId);
 
   if (!sprint) {
@@ -116,10 +99,7 @@ const startSprintService = async (
   }
 
   if (sprint.createdBy.toString() !== userId.toString()) {
-    throw new ApiError(
-      403,
-      "Only sprint creator can start sprint"
-    );
+    throw new ApiError(403, "Only sprint creator can start sprint");
   }
 
   const activeSprint = await Sprint.findOne({
@@ -129,10 +109,7 @@ const startSprintService = async (
   });
 
   if (activeSprint) {
-    throw new ApiError(
-      400,
-      "Another sprint is already active."
-    );
+    throw new ApiError(400, "Another sprint is already active.");
   }
 
   sprint.status = "ACTIVE";
@@ -144,10 +121,7 @@ const startSprintService = async (
 
 // ================= COMPLETE SPRINT =================
 
-const completeSprintService = async (
-  sprintId,
-  userId
-) => {
+const completeSprintService = async (sprintId, userId) => {
   const sprint = await Sprint.findById(sprintId);
 
   if (!sprint) {
@@ -155,10 +129,7 @@ const completeSprintService = async (
   }
 
   if (sprint.createdBy.toString() !== userId.toString()) {
-    throw new ApiError(
-      403,
-      "Only sprint creator can complete sprint"
-    );
+    throw new ApiError(403, "Only sprint creator can complete sprint");
   }
 
   sprint.status = "COMPLETED";
@@ -170,10 +141,7 @@ const completeSprintService = async (
 
 // ================= ADD TASKS =================
 
-const addTasksToSprintService = async (
-  sprintId,
-  taskIds
-) => {
+const addTasksToSprintService = async (sprintId, taskIds) => {
   const sprint = await Sprint.findById(sprintId);
 
   if (!sprint) {
@@ -185,10 +153,7 @@ const addTasksToSprintService = async (
   });
 
   if (tasks.length !== taskIds.length) {
-    throw new ApiError(
-      404,
-      "One or more tasks not found"
-    );
+    throw new ApiError(404, "One or more tasks not found");
   }
 
   for (const task of tasks) {
@@ -210,19 +175,14 @@ const addTasksToSprintService = async (
 
 // ================= REMOVE TASK =================
 
-const removeTaskFromSprintService = async (
-  sprintId,
-  taskId
-) => {
+const removeTaskFromSprintService = async (sprintId, taskId) => {
   const sprint = await Sprint.findById(sprintId);
 
   if (!sprint) {
     throw new ApiError(404, "Sprint not found");
   }
 
-  sprint.tasks = sprint.tasks.filter(
-    (id) => id.toString() !== taskId
-  );
+  sprint.tasks = sprint.tasks.filter((id) => id.toString() !== taskId);
 
   await sprint.save();
 

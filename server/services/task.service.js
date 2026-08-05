@@ -1,7 +1,6 @@
 const Task = require("../models/Task");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const ApiError = require("../utils/ApiError");
-
 
 // ================= CREATE TASK =================
 
@@ -34,14 +33,11 @@ const createTaskService = async (taskData, userId) => {
   }
 
   const member = existingProject.members.find(
-    (m) => m.user.toString() === userId.toString()
+    (m) => m.user.toString() === userId.toString(),
   );
 
   if (!member) {
-    throw new ApiError(
-      403,
-      "Only project members can create tasks"
-    );
+    throw new ApiError(403, "Only project members can create tasks");
   }
 
   const task = await Task.create({
@@ -144,7 +140,6 @@ const archiveTaskService = async (taskId, userId) => {
   await task.save();
 
   // Socket Event
-  
 
   return task;
 };

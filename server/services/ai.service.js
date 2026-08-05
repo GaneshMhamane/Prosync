@@ -1,6 +1,6 @@
 const AIAssistant = require("../models/AIAssistant");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const Task = require("../models/Task");
 const ApiError = require("../utils/ApiError");
 
@@ -12,7 +12,7 @@ const generateAIResponse = async (
   taskId,
   prompt,
   type,
-  userId
+  userId,
 ) => {
   const workspace = await Workspace.findById(workspaceId);
 
@@ -44,8 +44,7 @@ const generateAIResponse = async (
       break;
 
     case "SUBTASKS":
-      response =
-`Suggested Subtasks:
+      response = `Suggested Subtasks:
 
 1. Analyze requirements
 2. Design solution
@@ -57,23 +56,20 @@ const generateAIResponse = async (
       break;
 
     case "SUMMARY":
-      response =
-`Task Summary:
+      response = `Task Summary:
 
 This task focuses on completing the requested functionality while maintaining code quality and proper testing.`;
       break;
 
     case "PRIORITY":
-      response =
-`Recommended Priority: High
+      response = `Recommended Priority: High
 
 Reason:
 The task appears to impact core functionality and should be completed before dependent work.`;
       break;
 
     case "ESTIMATION":
-      response =
-`Estimated Effort:
+      response = `Estimated Effort:
 
 • Development: 6 hours
 • Testing: 2 hours
@@ -83,8 +79,7 @@ Total: 9 hours`;
       break;
 
     case "SPRINT_PLAN":
-      response =
-`Sprint Recommendation:
+      response = `Sprint Recommendation:
 
 Week 1:
 - Development
@@ -96,8 +91,7 @@ Week 2:
       break;
 
     case "BUG_ANALYSIS":
-      response =
-`Possible Root Causes:
+      response = `Possible Root Causes:
 
 • Invalid input
 • Missing validation

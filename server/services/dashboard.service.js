@@ -1,6 +1,6 @@
 console.log("Dashboard routes loaded");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const Task = require("../models/Task");
 
 // ================= DASHBOARD OVERVIEW =================
@@ -178,8 +178,7 @@ const getProgressService = async (userId) => {
     isArchived: false,
   });
 
-  const percentage =
-    total === 0 ? 0 : Math.round((completed / total) * 100);
+  const percentage = total === 0 ? 0 : Math.round((completed / total) * 100);
 
   return {
     total,

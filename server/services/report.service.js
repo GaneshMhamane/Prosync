@@ -1,5 +1,5 @@
 const Workspace = require("../models/Workspace");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const Task = require("../models/Task");
 
 // ================= DASHBOARD =================
@@ -27,55 +27,37 @@ const dashboardReportService = async (userId) => {
 
     Task.countDocuments({
       isArchived: false,
-      $or: [
-        { creator: userId },
-        { assignee: userId },
-      ],
+      $or: [{ creator: userId }, { assignee: userId }],
     }),
 
     Task.countDocuments({
       status: "Todo",
       isArchived: false,
-      $or: [
-        { creator: userId },
-        { assignee: userId },
-      ],
+      $or: [{ creator: userId }, { assignee: userId }],
     }),
 
     Task.countDocuments({
       status: "In Progress",
       isArchived: false,
-      $or: [
-        { creator: userId },
-        { assignee: userId },
-      ],
+      $or: [{ creator: userId }, { assignee: userId }],
     }),
 
     Task.countDocuments({
       status: "Review",
       isArchived: false,
-      $or: [
-        { creator: userId },
-        { assignee: userId },
-      ],
+      $or: [{ creator: userId }, { assignee: userId }],
     }),
 
     Task.countDocuments({
       status: "Done",
       isArchived: false,
-      $or: [
-        { creator: userId },
-        { assignee: userId },
-      ],
+      $or: [{ creator: userId }, { assignee: userId }],
     }),
 
     Task.countDocuments({
       priority: "High",
       isArchived: false,
-      $or: [
-        { creator: userId },
-        { assignee: userId },
-      ],
+      $or: [{ creator: userId }, { assignee: userId }],
     }),
   ]);
 
@@ -102,10 +84,7 @@ const taskStatusReportService = async (userId) => {
     {
       $match: {
         isArchived: false,
-        $or: [
-          { creator: userId },
-          { assignee: userId },
-        ],
+        $or: [{ creator: userId }, { assignee: userId }],
       },
     },
     {
@@ -146,10 +125,7 @@ const projectProgressReportService = async () => {
       project: project.name,
       total,
       completed,
-      progress:
-        total === 0
-          ? 0
-          : Math.round((completed / total) * 100),
+      progress: total === 0 ? 0 : Math.round((completed / total) * 100),
     });
   }
 
@@ -161,16 +137,10 @@ const projectProgressReportService = async () => {
 const recentTasksReportService = async (userId) => {
   return await Task.find({
     isArchived: false,
-    $or: [
-      { creator: userId },
-      { assignee: userId },
-    ],
+    $or: [{ creator: userId }, { assignee: userId }],
   })
     .populate("project", "name")
-    .populate(
-      "assignee",
-      "firstName lastName"
-    )
+    .populate("assignee", "firstName lastName")
     .sort({
       updatedAt: -1,
     })

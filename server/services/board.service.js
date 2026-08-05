@@ -1,5 +1,5 @@
 const Board = require("../models/Board");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const Task = require("../models/Task");
 const Workspace = require("../models/Workspace");
 const ApiError = require("../utils/ApiError");
@@ -7,13 +7,7 @@ const ApiError = require("../utils/ApiError");
 // ================= CREATE BOARD =================
 
 const createBoardService = async (data, userId) => {
-  const {
-    workspace,
-    project,
-    sprint,
-    name,
-    columns,
-  } = data;
+  const { workspace, project, sprint, name, columns } = data;
 
   const workspaceExists = await Workspace.findById(workspace);
 
@@ -89,11 +83,7 @@ const getBoardByIdService = async (boardId) => {
 
 // ================= UPDATE BOARD =================
 
-const updateBoardService = async (
-  boardId,
-  data,
-  userId
-) => {
+const updateBoardService = async (boardId, data, userId) => {
   const board = await Board.findById(boardId);
 
   if (!board) {
@@ -101,10 +91,7 @@ const updateBoardService = async (
   }
 
   if (board.createdBy.toString() !== userId.toString()) {
-    throw new ApiError(
-      403,
-      "Only board creator can update board"
-    );
+    throw new ApiError(403, "Only board creator can update board");
   }
 
   Object.assign(board, data);
@@ -116,10 +103,7 @@ const updateBoardService = async (
 
 // ================= DELETE BOARD =================
 
-const deleteBoardService = async (
-  boardId,
-  userId
-) => {
+const deleteBoardService = async (boardId, userId) => {
   const board = await Board.findById(boardId);
 
   if (!board) {
@@ -127,10 +111,7 @@ const deleteBoardService = async (
   }
 
   if (board.createdBy.toString() !== userId.toString()) {
-    throw new ApiError(
-      403,
-      "Only board creator can delete board"
-    );
+    throw new ApiError(403, "Only board creator can delete board");
   }
 
   await board.deleteOne();
@@ -142,9 +123,7 @@ const deleteBoardService = async (
 
 // ================= GET BOARD TASKS =================
 
-const getBoardTasksService = async (
-  boardId
-) => {
+const getBoardTasksService = async (boardId) => {
   const board = await Board.findById(boardId);
 
   if (!board) {
@@ -163,10 +142,7 @@ const getBoardTasksService = async (
 
 // ================= MOVE TASK =================
 
-const moveTaskService = async (
-  taskId,
-  status
-) => {
+const moveTaskService = async (taskId, status) => {
   const task = await Task.findById(taskId);
 
   if (!task) {
@@ -177,25 +153,19 @@ const moveTaskService = async (
 
   await task.save();
 
-  return task.populate(
-    "assignee",
-    "firstName lastName"
-  );
+  return task.populate("assignee", "firstName lastName");
 };
 
 // ================= BULK MOVE =================
 
-const bulkMoveTasksService = async (
-  taskIds,
-  status
-) => {
+const bulkMoveTasksService = async (taskIds, status) => {
   await Task.updateMany(
     {
       _id: { $in: taskIds },
     },
     {
       status,
-    }
+    },
   );
 
   return {
@@ -205,9 +175,7 @@ const bulkMoveTasksService = async (
 
 // ================= BOARD STATS =================
 
-const getBoardStatsService = async (
-  boardId
-) => {
+const getBoardStatsService = async (boardId) => {
   const board = await Board.findById(boardId);
 
   if (!board) {

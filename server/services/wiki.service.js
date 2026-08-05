@@ -1,20 +1,13 @@
 const Wiki = require("../models/Wiki");
 const Workspace = require("../models/Workspace");
-const Project = require("../models/Project");
+const Project = require("../models/teamProject");
 const ApiError = require("../utils/ApiError");
 
 // ================= CREATE WIKI =================
 
 const createWikiService = async (data, userId) => {
-  const {
-    title,
-    content,
-    workspace,
-    project,
-    parentPage,
-    visibility,
-    tags,
-  } = data;
+  const { title, content, workspace, project, parentPage, visibility, tags } =
+    data;
 
   const workspaceExists = await Workspace.findById(workspace);
 
@@ -38,10 +31,7 @@ const createWikiService = async (data, userId) => {
     }
   }
 
-  const slug = title
-    .toLowerCase()
-    .trim()
-    .replace(/\s+/g, "-");
+  const slug = title.toLowerCase().trim().replace(/\s+/g, "-");
 
   const wiki = await Wiki.create({
     title,
@@ -93,11 +83,7 @@ const getWikiByIdService = async (wikiId) => {
 
 // ================= UPDATE WIKI =================
 
-const updateWikiService = async (
-  wikiId,
-  data,
-  userId
-) => {
+const updateWikiService = async (wikiId, data, userId) => {
   const wiki = await Wiki.findById(wikiId);
 
   if (!wiki) {
@@ -107,17 +93,10 @@ const updateWikiService = async (
   Object.assign(wiki, data);
 
   if (data.title) {
-    wiki.slug = data.title
-      .toLowerCase()
-      .trim()
-      .replace(/\s+/g, "-");
+    wiki.slug = data.title.toLowerCase().trim().replace(/\s+/g, "-");
   }
 
-  if (
-    !wiki.contributors.some(
-      (id) => id.toString() === userId.toString()
-    )
-  ) {
+  if (!wiki.contributors.some((id) => id.toString() === userId.toString())) {
     wiki.contributors.push(userId);
   }
 
@@ -146,10 +125,7 @@ const deleteWikiService = async (wikiId) => {
 
 // ================= SEARCH WIKI =================
 
-const searchWikiService = async (
-  workspaceId,
-  keyword
-) => {
+const searchWikiService = async (workspaceId, keyword) => {
   return Wiki.find({
     workspace: workspaceId,
     isArchived: false,
@@ -161,16 +137,12 @@ const searchWikiService = async (
 
 // ================= PAGE TREE =================
 
-const getWikiTreeService = async (
-  workspaceId
-) => {
+const getWikiTreeService = async (workspaceId) => {
   return Wiki.find({
     workspace: workspaceId,
     isArchived: false,
   })
-    .select(
-      "title parentPage slug createdAt updatedAt"
-    )
+    .select("title parentPage slug createdAt updatedAt")
     .sort({ title: 1 });
 };
 
