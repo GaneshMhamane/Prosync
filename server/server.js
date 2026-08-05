@@ -10,10 +10,10 @@ connectDB();
 // ================= BULLMQ =================
 
 // Start Workers
-require("./workers");
+//require("./workers");
 
 // Start Queue Event Listeners
-require("./utils/queueEvents");
+//require("./utils/queueEvents");
 
 // ================= START SERVER =================
 
