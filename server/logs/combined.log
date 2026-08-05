@@ -1,0 +1,513 @@
+2026-07-26 20:50:27 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:51:03 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:52:55 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:54:00 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:54:37 [INFO] Application Started
+2026-07-26 20:54:37 [WARN] This is a warning
+2026-07-26 20:54:37 [ERROR] This is a test error
+2026-07-26 20:54:37 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:54:48 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:54:57 [INFO] Application Started
+2026-07-26 20:54:57 [WARN] This is a warning
+2026-07-26 20:54:57 [ERROR] This is a test error
+2026-07-26 20:54:57 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:55:15 [INFO] Application Started
+2026-07-26 20:55:15 [WARN] This is a warning
+2026-07-26 20:55:15 [ERROR] This is a test error
+2026-07-26 20:55:15 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:57:26 [INFO] Application Started
+2026-07-26 20:57:26 [WARN] This is a warning
+2026-07-26 20:57:26 [ERROR] This is a test error
+2026-07-26 20:57:26 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:57:30 [INFO] Application Started
+2026-07-26 20:57:30 [WARN] This is a warning
+2026-07-26 20:57:30 [ERROR] This is a test error
+2026-07-26 20:57:30 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:57:49 [INFO] Application Started
+2026-07-26 20:57:49 [WARN] This is a warning
+2026-07-26 20:57:49 [ERROR] This is a test error
+2026-07-26 20:57:49 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:57:53 [INFO] Application Started
+2026-07-26 20:57:53 [WARN] This is a warning
+2026-07-26 20:57:53 [ERROR] This is a test error
+2026-07-26 20:57:53 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:58:09 [INFO] Application Started
+2026-07-26 20:58:09 [WARN] This is a warning
+2026-07-26 20:58:09 [ERROR] This is a test error
+2026-07-26 20:58:09 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:58:18 [INFO] Application Started
+2026-07-26 20:58:18 [WARN] This is a warning
+2026-07-26 20:58:18 [ERROR] This is a test error
+2026-07-26 20:58:18 [INFO] 🚀 Server running on port 5000
+2026-07-26 20:58:42 [ERROR] TypeError: Cannot set property query of #<IncomingMessage> which has only a getter
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\express-mongo-sanitize\index.js:113:18
+    at Array.forEach (<anonymous>)
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\express-mongo-sanitize\index.js:110:44
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:342:13)
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:297:9
+    at processParams (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:582:12)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:291:5)
+    at compression (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\compression\index.js:243:5)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+2026-07-26 20:59:03 [ERROR] TypeError: Cannot set property query of #<IncomingMessage> which has only a getter
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\express-mongo-sanitize\index.js:113:18
+    at Array.forEach (<anonymous>)
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\express-mongo-sanitize\index.js:110:44
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:342:13)
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:297:9
+    at processParams (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:582:12)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\index.js:291:5)
+    at compression (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\compression\index.js:243:5)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+2026-07-26 21:00:25 [INFO] Application Started
+2026-07-26 21:00:25 [WARN] This is a warning
+2026-07-26 21:00:25 [ERROR] This is a test error
+2026-07-26 21:00:25 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:00:37 [INFO] Application Started
+2026-07-26 21:00:37 [WARN] This is a warning
+2026-07-26 21:00:38 [ERROR] This is a test error
+2026-07-26 21:00:38 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:01:45 [INFO] Application Started
+2026-07-26 21:01:45 [WARN] This is a warning
+2026-07-26 21:01:45 [ERROR] This is a test error
+2026-07-26 21:01:45 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:08:43 [INFO] Application Started
+2026-07-26 21:08:43 [WARN] This is a warning
+2026-07-26 21:08:43 [ERROR] This is a test error
+2026-07-26 21:08:43 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:10:06 [INFO] Application Started
+2026-07-26 21:10:06 [WARN] This is a warning
+2026-07-26 21:10:06 [ERROR] This is a test error
+2026-07-26 21:10:06 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:11:49 [INFO] Application Started
+2026-07-26 21:11:49 [WARN] This is a warning
+2026-07-26 21:11:49 [ERROR] This is a test error
+2026-07-26 21:11:49 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:12:06 [INFO] Application Started
+2026-07-26 21:12:06 [WARN] This is a warning
+2026-07-26 21:12:06 [ERROR] This is a test error
+2026-07-26 21:12:06 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:12:34 [INFO] Application Started
+2026-07-26 21:12:34 [WARN] This is a warning
+2026-07-26 21:12:34 [ERROR] This is a test error
+2026-07-26 21:12:34 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:15:14 [INFO] Application Started
+2026-07-26 21:15:14 [WARN] This is a warning
+2026-07-26 21:15:14 [ERROR] This is a test error
+2026-07-26 21:15:14 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:15:31 [INFO] Application Started
+2026-07-26 21:15:31 [WARN] This is a warning
+2026-07-26 21:15:31 [ERROR] This is a test error
+2026-07-26 21:15:31 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:18:37 [INFO] Application Started
+2026-07-26 21:18:37 [WARN] This is a warning
+2026-07-26 21:18:37 [ERROR] This is a test error
+2026-07-26 21:18:37 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:18:57 [INFO] Application Started
+2026-07-26 21:18:57 [WARN] This is a warning
+2026-07-26 21:18:57 [ERROR] This is a test error
+2026-07-26 21:18:57 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:21:00 [INFO] Application Started
+2026-07-26 21:21:00 [WARN] This is a warning
+2026-07-26 21:21:00 [ERROR] This is a test error
+2026-07-26 21:21:00 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:29:03 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:30:55 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:30:57 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:32:29 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:33:46 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:35:52 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:54:32 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:55:20 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:56:05 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:56:44 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:57:15 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:57:55 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:58:31 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:58:57 [INFO] 🚀 Server running on port 5000
+2026-07-26 21:59:36 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:00:15 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:01:09 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:01:48 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:02:22 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:03:03 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:04:35 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:05:09 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:05:49 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:06:25 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:06:57 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:07:38 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:09:38 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:10:36 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:11:14 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:16:27 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:17:53 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:18:23 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:19:24 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:20:10 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:22:48 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:23:02 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:24:50 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:25:57 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:26:05 [INFO] 🚀 Server running on port 5000
+2026-07-26 22:26:51 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:28:05 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:29:12 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:33:37 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:35:24 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:37:28 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:37:52 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:38:18 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:41:03 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:41:17 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:42:09 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:45:22 [INFO] 🚀 Server running on port 5000
+2026-07-26 23:47:04 [INFO] 🚀 Server running on port 5000
+2026-07-27 10:59:22 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:03:50 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:03:56 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:04:05 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:04:10 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:04:58 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:05:24 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:07:36 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:08:35 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:11:00 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:11:12 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:13:33 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:13:49 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:15:12 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:16:32 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:16:43 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:17:03 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:19:00 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:20:27 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:20:34 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:22:08 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:22:18 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:24:42 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:24:52 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:27:57 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:31:13 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:32:45 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:32:57 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:35:58 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:36:05 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:38:23 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:38:29 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:39:43 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:42:16 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:42:41 [INFO] 🚀 Server running on port 5000
+2026-07-27 11:42:56 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:46:19 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:48:12 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:48:24 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:48:45 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:49:12 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:49:34 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:49:48 [INFO] 🚀 Server running on port 5000
+2026-07-28 09:50:30 [INFO] 🚀 Server running on port 5000
+2026-07-30 12:14:08 [ERROR] Error: Email or Username already exists
+    at registerUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:22:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async registerUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:11:20)
+2026-07-30 12:14:15 [ERROR] Error: Email or Username already exists
+    at registerUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:22:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async registerUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:11:20)
+2026-07-30 12:14:46 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:65:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:28:20)
+2026-07-30 12:14:53 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:65:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:28:20)
+2026-07-30 12:35:45 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:28:20)
+2026-07-31 23:49:36 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:65:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:28:20)
+2026-08-01 00:30:34 [ERROR] TypeError: getIO is not a function
+    at createTaskService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\task.service.js:69:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createTask (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\task.controller.js:13:18)
+2026-08-01 00:30:43 [ERROR] TypeError: getIO is not a function
+    at createTaskService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\task.service.js:69:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createTask (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\task.controller.js:13:18)
+2026-08-01 00:30:55 [ERROR] TypeError: getIO is not a function
+    at createTaskService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\task.service.js:69:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createTask (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\task.controller.js:13:18)
+2026-08-01 00:31:17 [ERROR] TypeError: getIO is not a function
+    at createTaskService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\task.service.js:69:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createTask (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\task.controller.js:13:18)
+2026-08-01 00:39:10 [ERROR] ReferenceError: getIO is not defined
+    at createTaskService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\task.service.js:69:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createTask (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\task.controller.js:13:18)
+2026-08-01 00:39:33 [ERROR] ReferenceError: getIO is not defined
+    at createTaskService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\task.service.js:69:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createTask (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\task.controller.js:13:18)
+2026-08-01 00:39:40 [ERROR] ReferenceError: getIO is not defined
+    at createTaskService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\task.service.js:69:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createTask (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\task.controller.js:13:18)
+2026-08-01 12:56:35 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:28:20)
+2026-08-01 12:56:42 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:28:20)
+2026-08-01 12:57:27 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 12:57:31 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 12:57:40 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 12:57:40 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 12:57:41 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:17:54 [ERROR] Error: Member not found
+    at updateRoleService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:108:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async updateRole (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:61:20)
+2026-08-01 13:19:09 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:19:13 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:19:14 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:19:18 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:19:19 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:19:19 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:19:19 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-01 13:19:25 [ERROR] Error: User not found
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:44:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-02 23:02:47 [ERROR] TypeError: getMembersService is not a function
+    at getMembers (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:40:27)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:03 [ERROR] TypeError: getMembersService is not a function
+    at getMembers (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:40:27)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:06 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:11 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:11 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:12 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:15 [ERROR] TypeError: getMembersService is not a function
+    at getMembers (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:40:27)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:17 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:18 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:18 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:20 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:21 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:03:25 [ERROR] TypeError: getMembersService is not a function
+    at getMembers (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:40:27)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:07:26 [ERROR] TypeError: getMembersService is not a function
+    at getMembers (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:36:27)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:07:49 [ERROR] TypeError: inviteMemberService is not a function
+    at inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:26)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-02 23:09:27 [ERROR] Error: User is already a team member
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:51:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-02 23:11:15 [ERROR] ValidationError: Notification validation failed: type: `TEAM` is not a valid enum value for path `type`.
+    at model.validate (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\document.js:2880:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\model.js:399:7)
+    at async maybeTracedSave (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\model.js:675:7)
+    at async Function.create (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\model.js:2763:5)
+    at async createNotificationService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\notification.service.js:24:3)
+    at async inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:71:3)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-02 23:14:07 [ERROR] Error: User is already a team member
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:51:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-02 23:15:49 [ERROR] ValidationError: Notification validation failed: type: `TEAM` is not a valid enum value for path `type`.
+    at model.validate (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\document.js:2880:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\model.js:399:7)
+    at async maybeTracedSave (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\model.js:675:7)
+    at async Function.create (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\mongoose\lib\model.js:2763:5)
+    at async createNotificationService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\notification.service.js:24:3)
+    at async inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:71:3)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-02 23:21:11 [ERROR] Error: User is already a team member
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:62:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-03 08:36:53 [ERROR] Error: User is already a team member
+    at inviteMemberService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\team.service.js:62:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async inviteMember (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\team.controller.js:14:20)
+2026-08-03 12:02:06 [ERROR] TypeError: Cannot read properties of undefined (reading 'workspaceId')
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\authorize.middleware.js:8:18
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-03 12:11:15 [ERROR] TypeError: Cannot read properties of undefined (reading 'workspaceId')
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\authorize.middleware.js:8:18
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-04 00:03:23 [ERROR] TypeError: Cannot read properties of undefined (reading 'workspaceId')
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\authorize.middleware.js:8:18
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-04 09:22:05 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:30:20)
+2026-08-04 09:22:23 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:30:20)
+2026-08-04 09:22:51 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:30:20)
+2026-08-04 11:44:32 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:30:20)
+2026-08-04 11:45:47 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:75:11)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:30:20)
+2026-08-04 11:46:40 [ERROR] TypeError: Cannot read properties of undefined (reading 'workspaceId')
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\authorize.middleware.js:8:18
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-04 11:46:57 [ERROR] TypeError: Cannot read properties of undefined (reading 'workspaceId')
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\authorize.middleware.js:8:18
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-04 11:47:08 [ERROR] TypeError: Cannot read properties of undefined (reading 'workspaceId')
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\authorize.middleware.js:8:18
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-04 11:47:44 [ERROR] TypeError: Cannot read properties of undefined (reading 'workspaceId')
+    at C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\authorize.middleware.js:8:18
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\node_modules\router\lib\route.js:157:13)
+    at protect (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\middleware\auth.middleware.js:68:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-04 12:25:33 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:65:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:30:20)
+2026-08-04 12:25:55 [ERROR] Error: Invalid Email or Password
+    at loginUserService (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\services\auth.service.js:65:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async loginUser (C:\Users\Admin\OneDrive\Desktop\project\myapp\server\controllers\auth.controller.js:30:20)
