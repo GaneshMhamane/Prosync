@@ -1,14 +1,13 @@
-let io = null;
+let io;
 
-const setIO = (socketInstance) => {
-  io = socketInstance;
+const setIO = (socketIO) => {
+  io = socketIO;
 };
 
 const getIO = () => {
   if (!io) {
-    throw new Error("Socket.IO not initialized");
+    throw new Error("Socket.IO has not been initialized.");
   }
-
   return io;
 };
 

@@ -8,24 +8,22 @@ const rateLimit = require("express-rate-limit");
 const swaggerUi = require("swagger-ui-express");
 const swaggerSpec = require("./config/swagger");
 
-const roleRoutes = require("./routes/role.routes");
 const testRoutes = require("./routes/test.routes");
 const teamRoutes = require("./routes/team.routes");
 const notificationRoutes = require("./routes/notification.routes");
 
 const app = express();
 
-// ================= CORS (must come first!) =================
+// ================= CORS =================
 
 const corsOptions = {
-  origin: "http://localhost:5173", // your Vite frontend
+  origin: "http://localhost:5173",
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"], // Authorization needed for Bearer token
-  // credentials: true, // only enable this if you switch to cookie-based auth
+  allowedHeaders: ["Content-Type", "Authorization"],
 };
 
 app.use(cors(corsOptions));
-app.options(/.*/, cors(corsOptions)); // handle preflight requests explicitly
+app.options(/.*/, cors(corsOptions));
 
 // ================= SECURITY =================
 
@@ -41,7 +39,7 @@ const limiter = rateLimit({
 
 app.use(limiter);
 
-// ================= GENERAL =================
+// ================= BODY PARSER =================
 
 app.use(express.json());
 
@@ -66,7 +64,7 @@ app.use("/api/tasks", require("./routes/task.routes"));
 app.use("/api/comments", require("./routes/comment.routes"));
 app.use("/api/activity", require("./routes/activity.routes"));
 app.use("/api/dashboard", require("./routes/dashboard.routes"));
-app.use("/api/notifications", require("./routes/notification.routes"));
+app.use("/api/notifications", notificationRoutes);
 app.use("/api/search", require("./routes/search.routes"));
 app.use("/api/subtasks", require("./routes/subtask.routes"));
 app.use("/api/labels", require("./routes/label.routes"));
@@ -83,10 +81,8 @@ app.use("/api/organizations", require("./routes/organization.routes"));
 app.use("/api/ai", require("./routes/ai.routes"));
 app.use("/api/audit", require("./routes/audit.routes"));
 app.use("/api/health", require("./routes/health.routes"));
-app.use("/api/roles", roleRoutes);
 app.use("/api/test", testRoutes);
 app.use("/api/team", teamRoutes);
-app.use("/api/notifications", notificationRoutes);
 
 // ================= SWAGGER =================
 
