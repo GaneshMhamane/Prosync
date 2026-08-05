@@ -8,7 +8,7 @@ const {
   updateEventService,
   deleteEventService,
   getUpcomingEventsService,
-} = require("../services/event.service");
+} = require("../temp_services/event.service");
 
 // ================= CREATE EVENT =================
 
@@ -63,7 +63,7 @@ const updateEvent = asyncHandler(async (req, res) => {
   const event = await updateEventService(
     req.params.eventId,
     req.body,
-    req.user._id
+    req.user._id,
   );
 
   res.json({
@@ -76,10 +76,7 @@ const updateEvent = asyncHandler(async (req, res) => {
 // ================= DELETE EVENT =================
 
 const deleteEvent = asyncHandler(async (req, res) => {
-  const result = await deleteEventService(
-    req.params.eventId,
-    req.user._id
-  );
+  const result = await deleteEventService(req.params.eventId, req.user._id);
 
   res.json({
     success: true,
@@ -92,10 +89,7 @@ const deleteEvent = asyncHandler(async (req, res) => {
 const getUpcomingEvents = asyncHandler(async (req, res) => {
   const days = Number(req.query.days) || 7;
 
-  const events = await getUpcomingEventsService(
-    req.user._id,
-    days
-  );
+  const events = await getUpcomingEventsService(req.user._id, days);
 
   res.json({
     success: true,

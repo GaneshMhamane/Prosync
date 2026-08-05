@@ -3,7 +3,7 @@ const {
   getMembersService,
   updateRoleService,
   removeMemberService,
-} = require("../services/team.service");
+} = require("../temp_services/team.service");
 
 // ================= INVITE MEMBER =================
 
@@ -15,7 +15,7 @@ const inviteMember = async (req, res, next) => {
       workspaceId,
       email,
       role,
-      req.user._id
+      req.user._id,
     );
 
     res.status(201).json({
@@ -33,9 +33,7 @@ const inviteMember = async (req, res, next) => {
 
 const getMembers = async (req, res, next) => {
   try {
-    const members = await getMembersService(
-      req.params.workspaceId
-    );
+    const members = await getMembersService(req.params.workspaceId);
 
     res.status(200).json({
       success: true,
@@ -54,10 +52,7 @@ const updateRole = async (req, res, next) => {
   try {
     const { role } = req.body;
 
-    const member = await updateRoleService(
-      req.params.id,
-      role
-    );
+    const member = await updateRoleService(req.params.id, role);
 
     res.status(200).json({
       success: true,
@@ -74,9 +69,7 @@ const updateRole = async (req, res, next) => {
 
 const removeMember = async (req, res, next) => {
   try {
-    await removeMemberService(
-      req.params.id
-    );
+    await removeMemberService(req.params.id);
 
     res.status(200).json({
       success: true,

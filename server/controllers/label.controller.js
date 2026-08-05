@@ -5,14 +5,11 @@ const {
   deleteLabelService,
   assignLabelToTaskService,
   removeLabelFromTaskService,
-} = require("../services/label.service");
+} = require("../temp_services/label.service");
 
 const createLabel = async (req, res, next) => {
   try {
-    const label = await createLabelService(
-      req.user._id,
-      req.body
-    );
+    const label = await createLabelService(req.user._id, req.body);
 
     res.status(201).json({
       success: true,
@@ -26,9 +23,7 @@ const createLabel = async (req, res, next) => {
 
 const getLabels = async (req, res, next) => {
   try {
-    const labels = await getLabelsService(
-      req.params.workspaceId
-    );
+    const labels = await getLabelsService(req.params.workspaceId);
 
     res.json({
       success: true,
@@ -42,10 +37,7 @@ const getLabels = async (req, res, next) => {
 // Update Label
 const updateLabel = async (req, res, next) => {
   try {
-    const label = await updateLabelService(
-      req.params.id,
-      req.body
-    );
+    const label = await updateLabelService(req.params.id, req.body);
 
     res.json({
       success: true,
@@ -76,7 +68,7 @@ const assignLabel = async (req, res, next) => {
   try {
     const task = await assignLabelToTaskService(
       req.params.taskId,
-      req.body.labelId
+      req.body.labelId,
     );
 
     res.json({
@@ -94,7 +86,7 @@ const removeLabel = async (req, res, next) => {
   try {
     const task = await removeLabelFromTaskService(
       req.params.taskId,
-      req.params.labelId
+      req.params.labelId,
     );
 
     res.json({

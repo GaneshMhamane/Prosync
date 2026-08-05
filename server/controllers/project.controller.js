@@ -4,7 +4,7 @@ const {
   getProjectByIdService,
   updateProjectService,
   archiveProjectService,
-} = require("../services/project.service");
+} = require("../temp_services/project.service");
 
 // ================= CREATE PROJECT =================
 
@@ -42,10 +42,7 @@ const getMyProjects = async (req, res, next) => {
 
 const getProjectById = async (req, res, next) => {
   try {
-    const project = await getProjectByIdService(
-      req.params.id,
-      req.user._id
-    );
+    const project = await getProjectByIdService(req.params.id, req.user._id);
 
     res.status(200).json({
       success: true,
@@ -63,7 +60,7 @@ const updateProject = async (req, res, next) => {
     const project = await updateProjectService(
       req.params.id,
       req.body,
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({

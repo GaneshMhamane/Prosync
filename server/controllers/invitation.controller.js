@@ -4,7 +4,7 @@ const {
   acceptInvitationService,
   rejectInvitationService,
   cancelInvitationService,
-} = require("../services/invitation.service");
+} = require("../temp_services/invitation.service");
 
 // ================= SEND INVITATION =================
 
@@ -15,7 +15,7 @@ const sendInvitation = async (req, res, next) => {
     const result = await sendInvitationService(
       workspaceId,
       email,
-      req.user._id
+      req.user._id,
     );
 
     res.status(201).json({
@@ -35,9 +35,7 @@ const getPendingInvitations = async (req, res, next) => {
   try {
     const { workspaceId } = req.params;
 
-    const invitations = await getPendingInvitationsService(
-      workspaceId
-    );
+    const invitations = await getPendingInvitationsService(workspaceId);
 
     res.status(200).json({
       success: true,
@@ -55,10 +53,7 @@ const acceptInvitation = async (req, res, next) => {
   try {
     const { token } = req.params;
 
-    const workspace = await acceptInvitationService(
-      token,
-      req.user._id
-    );
+    const workspace = await acceptInvitationService(token, req.user._id);
 
     res.status(200).json({
       success: true,

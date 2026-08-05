@@ -10,7 +10,7 @@ const {
   transferOwnershipService,
   addWorkspaceService,
   removeWorkspaceService,
-} = require("../services/organization.service");
+} = require("../temp_services/organization.service");
 
 // ================= CREATE ORGANIZATION =================
 
@@ -18,7 +18,7 @@ const createOrganization = async (req, res, next) => {
   try {
     const organization = await createOrganizationService(
       req.body,
-      req.user._id
+      req.user._id,
     );
 
     res.status(201).json({
@@ -35,9 +35,7 @@ const createOrganization = async (req, res, next) => {
 
 const getMyOrganizations = async (req, res, next) => {
   try {
-    const organizations = await getMyOrganizationsService(
-      req.user._id
-    );
+    const organizations = await getMyOrganizationsService(req.user._id);
 
     res.status(200).json({
       success: true,
@@ -54,7 +52,7 @@ const getMyOrganizations = async (req, res, next) => {
 const getOrganizationById = async (req, res, next) => {
   try {
     const organization = await getOrganizationByIdService(
-      req.params.organizationId
+      req.params.organizationId,
     );
 
     res.status(200).json({
@@ -72,7 +70,7 @@ const updateOrganization = async (req, res, next) => {
   try {
     const organization = await updateOrganizationService(
       req.params.organizationId,
-      req.body
+      req.body,
     );
 
     res.status(200).json({
@@ -89,9 +87,7 @@ const updateOrganization = async (req, res, next) => {
 
 const deleteOrganization = async (req, res, next) => {
   try {
-    const result = await deleteOrganizationService(
-      req.params.organizationId
-    );
+    const result = await deleteOrganizationService(req.params.organizationId);
 
     res.status(200).json({
       success: true,
@@ -111,7 +107,7 @@ const addMember = async (req, res, next) => {
     const organization = await addMemberService(
       req.params.organizationId,
       userId,
-      role
+      role,
     );
 
     res.status(200).json({
@@ -130,7 +126,7 @@ const removeMember = async (req, res, next) => {
   try {
     const result = await removeMemberService(
       req.params.organizationId,
-      req.params.userId
+      req.params.userId,
     );
 
     res.status(200).json({
@@ -151,7 +147,7 @@ const updateMemberRole = async (req, res, next) => {
     const organization = await updateMemberRoleService(
       req.params.organizationId,
       req.params.userId,
-      role
+      role,
     );
 
     res.status(200).json({
@@ -172,7 +168,7 @@ const transferOwnership = async (req, res, next) => {
 
     const organization = await transferOwnershipService(
       req.params.organizationId,
-      newOwnerId
+      newOwnerId,
     );
 
     res.status(200).json({
@@ -193,7 +189,7 @@ const addWorkspace = async (req, res, next) => {
 
     const organization = await addWorkspaceService(
       req.params.organizationId,
-      workspaceId
+      workspaceId,
     );
 
     res.status(200).json({
@@ -212,7 +208,7 @@ const removeWorkspace = async (req, res, next) => {
   try {
     const result = await removeWorkspaceService(
       req.params.organizationId,
-      req.params.workspaceId
+      req.params.workspaceId,
     );
 
     res.status(200).json({

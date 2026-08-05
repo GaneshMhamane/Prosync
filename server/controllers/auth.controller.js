@@ -4,7 +4,7 @@ const {
   getCurrentUserService,
   updateProfileService,
   changePasswordService,
-} = require("../services/auth.service");
+} = require("../temp_services/auth.service");
 
 // ================= REGISTER =================
 

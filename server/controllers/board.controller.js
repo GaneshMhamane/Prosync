@@ -10,7 +10,7 @@ const {
   moveTaskService,
   bulkMoveTasksService,
   getBoardStatsService,
-} = require("../services/board.service");
+} = require("../temp_services/board.service");
 
 // ================= CREATE BOARD =================
 

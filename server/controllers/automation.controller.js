@@ -5,16 +5,13 @@ const {
   updateAutomationService,
   deleteAutomationService,
   toggleAutomationService,
-} = require("../services/automation.service");
+} = require("../temp_services/automation.service");
 
 // ================= CREATE AUTOMATION =================
 
 const createAutomation = async (req, res, next) => {
   try {
-    const automation = await createAutomationService(
-      req.body,
-      req.user._id
-    );
+    const automation = await createAutomationService(req.body, req.user._id);
 
     res.status(201).json({
       success: true,
@@ -30,10 +27,9 @@ const createAutomation = async (req, res, next) => {
 
 const getWorkspaceAutomations = async (req, res, next) => {
   try {
-    const automations =
-      await getWorkspaceAutomationsService(
-        req.params.workspaceId
-      );
+    const automations = await getWorkspaceAutomationsService(
+      req.params.workspaceId,
+    );
 
     res.status(200).json({
       success: true,
@@ -49,9 +45,7 @@ const getWorkspaceAutomations = async (req, res, next) => {
 
 const getAutomationById = async (req, res, next) => {
   try {
-    const automation = await getAutomationByIdService(
-      req.params.automationId
-    );
+    const automation = await getAutomationByIdService(req.params.automationId);
 
     res.status(200).json({
       success: true,
@@ -66,11 +60,10 @@ const getAutomationById = async (req, res, next) => {
 
 const updateAutomation = async (req, res, next) => {
   try {
-    const automation =
-      await updateAutomationService(
-        req.params.automationId,
-        req.body
-      );
+    const automation = await updateAutomationService(
+      req.params.automationId,
+      req.body,
+    );
 
     res.status(200).json({
       success: true,
@@ -86,10 +79,7 @@ const updateAutomation = async (req, res, next) => {
 
 const deleteAutomation = async (req, res, next) => {
   try {
-    const result =
-      await deleteAutomationService(
-        req.params.automationId
-      );
+    const result = await deleteAutomationService(req.params.automationId);
 
     res.status(200).json({
       success: true,
@@ -104,10 +94,7 @@ const deleteAutomation = async (req, res, next) => {
 
 const toggleAutomation = async (req, res, next) => {
   try {
-    const automation =
-      await toggleAutomationService(
-        req.params.automationId
-      );
+    const automation = await toggleAutomationService(req.params.automationId);
 
     res.status(200).json({
       success: true,

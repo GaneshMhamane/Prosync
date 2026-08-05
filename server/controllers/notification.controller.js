@@ -5,15 +5,13 @@ const {
   markAsReadService,
   markAllAsReadService,
   deleteNotificationService,
-} = require("../services/notification.service");
+} = require("../temp_services/notification.service");
 
 // ================= GET NOTIFICATIONS =================
 
 const getNotifications = async (req, res, next) => {
   try {
-    const notifications = await getNotificationsService(
-      req.user._id
-    );
+    const notifications = await getNotificationsService(req.user._id);
 
     res.status(200).json({
       success: true,
@@ -29,9 +27,7 @@ const getNotifications = async (req, res, next) => {
 
 const getUnreadCount = async (req, res, next) => {
   try {
-    const count = await getUnreadCountService(
-      req.user._id
-    );
+    const count = await getUnreadCountService(req.user._id);
 
     res.status(200).json({
       success: true,
@@ -46,10 +42,7 @@ const getUnreadCount = async (req, res, next) => {
 
 const markAsRead = async (req, res, next) => {
   try {
-    const notification = await markAsReadService(
-      req.params.id,
-      req.user._id
-    );
+    const notification = await markAsReadService(req.params.id, req.user._id);
 
     if (!notification) {
       return res.status(404).json({
@@ -89,7 +82,7 @@ const deleteNotification = async (req, res, next) => {
   try {
     const notification = await deleteNotificationService(
       req.params.id,
-      req.user._id
+      req.user._id,
     );
 
     if (!notification) {

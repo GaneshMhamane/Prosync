@@ -3,42 +3,36 @@ const {
   getCommentsByTaskService,
   updateCommentService,
   deleteCommentService,
-} = require("../services/comment.service");
+} = require("../temp_services/comment.service");
 
 // ================= CREATE COMMENT =================
 
 const createComment = async (req, res, next) => {
   try {
-    const comment = await createCommentService(
-      req.body,
-      req.user._id
-    );
+    const comment = await createCommentService(req.body, req.user._id);
 
     // ================= SOCKET EVENT =================
-const { getIO } = require("../socketManager");
+    const { getIO } = require("../socketManager");
 
-const io = getIO();
+    const io = getIO();
 
     if (io) {
       if (comment.workspace) {
         io.to(`workspace:${comment.workspace}`).emit(
           "comment:created",
-          comment
+          comment,
         );
       }
 
       if (comment.project) {
         io.to(`project:${comment.project}`).emit(
           "project:comment-created",
-          comment
+          comment,
         );
       }
 
       if (comment.task) {
-        io.to(`task:${comment.task}`).emit(
-          "task:comment-created",
-          comment
-        );
+        io.to(`task:${comment.task}`).emit("task:comment-created", comment);
       }
     }
 
@@ -56,9 +50,7 @@ const io = getIO();
 
 const getCommentsByTask = async (req, res, next) => {
   try {
-    const comments = await getCommentsByTaskService(
-      req.params.taskId
-    );
+    const comments = await getCommentsByTaskService(req.params.taskId);
 
     res.status(200).json({
       success: true,
@@ -77,35 +69,32 @@ const updateComment = async (req, res, next) => {
     const comment = await updateCommentService(
       req.params.id,
       req.user._id,
-      req.body
+      req.body,
     );
 
     // ================= SOCKET EVENT =================
 
     const { getIO } = require("../socketManager");
 
-const io = getIO();
+    const io = getIO();
 
     if (io) {
       if (comment.workspace) {
         io.to(`workspace:${comment.workspace}`).emit(
           "comment:updated",
-          comment
+          comment,
         );
       }
 
       if (comment.project) {
         io.to(`project:${comment.project}`).emit(
           "project:comment-updated",
-          comment
+          comment,
         );
       }
 
       if (comment.task) {
-        io.to(`task:${comment.task}`).emit(
-          "task:comment-updated",
-          comment
-        );
+        io.to(`task:${comment.task}`).emit("task:comment-updated", comment);
       }
     }
 
@@ -123,43 +112,31 @@ const io = getIO();
 
 const deleteComment = async (req, res, next) => {
   try {
-    const comment = await deleteCommentService(
-      req.params.id,
-      req.user._id
-    );
+    const comment = await deleteCommentService(req.params.id, req.user._id);
 
     // ================= SOCKET EVENT =================
 
-   const { getIO } = require("../socketManager");
+    const { getIO } = require("../socketManager");
 
-const io = getIO();
+    const io = getIO();
 
     if (io && comment) {
       if (comment.workspace) {
-        io.to(`workspace:${comment.workspace}`).emit(
-          "comment:deleted",
-          {
-            commentId: comment._id,
-          }
-        );
+        io.to(`workspace:${comment.workspace}`).emit("comment:deleted", {
+          commentId: comment._id,
+        });
       }
 
       if (comment.project) {
-        io.to(`project:${comment.project}`).emit(
-          "project:comment-deleted",
-          {
-            commentId: comment._id,
-          }
-        );
+        io.to(`project:${comment.project}`).emit("project:comment-deleted", {
+          commentId: comment._id,
+        });
       }
 
       if (comment.task) {
-        io.to(`task:${comment.task}`).emit(
-          "task:comment-deleted",
-          {
-            commentId: comment._id,
-          }
-        );
+        io.to(`task:${comment.task}`).emit("task:comment-deleted", {
+          commentId: comment._id,
+        });
       }
     }
 

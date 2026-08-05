@@ -6,16 +6,13 @@ const {
   deleteWikiService,
   searchWikiService,
   getWikiTreeService,
-} = require("../services/wiki.service");
+} = require("../temp_services/wiki.service");
 
 // ================= CREATE WIKI =================
 
 const createWiki = async (req, res, next) => {
   try {
-    const wiki = await createWikiService(
-      req.body,
-      req.user._id
-    );
+    const wiki = await createWikiService(req.body, req.user._id);
 
     res.status(201).json({
       success: true,
@@ -31,9 +28,7 @@ const createWiki = async (req, res, next) => {
 
 const getWorkspaceWikis = async (req, res, next) => {
   try {
-    const wikis = await getWorkspaceWikisService(
-      req.params.workspaceId
-    );
+    const wikis = await getWorkspaceWikisService(req.params.workspaceId);
 
     res.status(200).json({
       success: true,
@@ -49,9 +44,7 @@ const getWorkspaceWikis = async (req, res, next) => {
 
 const getWikiById = async (req, res, next) => {
   try {
-    const wiki = await getWikiByIdService(
-      req.params.wikiId
-    );
+    const wiki = await getWikiByIdService(req.params.wikiId);
 
     res.status(200).json({
       success: true,
@@ -69,7 +62,7 @@ const updateWiki = async (req, res, next) => {
     const wiki = await updateWikiService(
       req.params.wikiId,
       req.body,
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -86,9 +79,7 @@ const updateWiki = async (req, res, next) => {
 
 const deleteWiki = async (req, res, next) => {
   try {
-    const result = await deleteWikiService(
-      req.params.wikiId
-    );
+    const result = await deleteWikiService(req.params.wikiId);
 
     res.status(200).json({
       success: true,
@@ -105,10 +96,7 @@ const searchWiki = async (req, res, next) => {
   try {
     const keyword = req.query.keyword || "";
 
-    const wikis = await searchWikiService(
-      req.params.workspaceId,
-      keyword
-    );
+    const wikis = await searchWikiService(req.params.workspaceId, keyword);
 
     res.status(200).json({
       success: true,
@@ -124,9 +112,7 @@ const searchWiki = async (req, res, next) => {
 
 const getWikiTree = async (req, res, next) => {
   try {
-    const tree = await getWikiTreeService(
-      req.params.workspaceId
-    );
+    const tree = await getWikiTreeService(req.params.workspaceId);
 
     res.status(200).json({
       success: true,

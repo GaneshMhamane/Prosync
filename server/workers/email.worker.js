@@ -2,7 +2,7 @@ const { Worker } = require("bullmq");
 
 const connection = require("../config/redis");
 
-const emailService = require("../services/email.service");
+const emailService = require("../temp_services/email.service");
 
 const worker = new Worker(
   "emailQueue",
@@ -13,7 +13,7 @@ const worker = new Worker(
   },
   {
     connection,
-  }
+  },
 );
 
 worker.on("completed", (job) => {
@@ -21,8 +21,5 @@ worker.on("completed", (job) => {
 });
 
 worker.on("failed", (job, err) => {
-  console.error(
-    `Email Job ${job.id} Failed`,
-    err
-  );
+  console.error(`Email Job ${job.id} Failed`, err);
 });

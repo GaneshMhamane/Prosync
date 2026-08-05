@@ -6,14 +6,14 @@ const {
   deleteTimeEntryService,
   getUserTimeHistoryService,
   getTaskTotalTimeService,
-} = require("../services/time.service");
+} = require("../temp_services/time.service");
 // Start Timer
 const startTimer = async (req, res, next) => {
   try {
     const timer = await startTimerService(
       req.params.taskId,
       req.user._id,
-      req.body.description
+      req.body.description,
     );
 
     res.status(201).json({
@@ -29,9 +29,7 @@ const startTimer = async (req, res, next) => {
 // Get Task Time Entries
 const getTaskTimeEntries = async (req, res, next) => {
   try {
-    const entries = await getTaskTimeEntriesService(
-      req.params.taskId
-    );
+    const entries = await getTaskTimeEntriesService(req.params.taskId);
 
     res.json({
       success: true,
@@ -46,10 +44,7 @@ const getTaskTimeEntries = async (req, res, next) => {
 // Stop Timer
 const stopTimer = async (req, res, next) => {
   try {
-    const timer = await stopTimerService(
-      req.params.id,
-      req.user._id
-    );
+    const timer = await stopTimerService(req.params.id, req.user._id);
 
     res.json({
       success: true,
@@ -67,7 +62,7 @@ const createManualTimeLog = async (req, res, next) => {
     const entry = await createManualTimeLogService(
       req.params.taskId,
       req.user._id,
-      req.body
+      req.body,
     );
 
     res.status(201).json({
@@ -97,9 +92,7 @@ const deleteTimeEntry = async (req, res, next) => {
 // User Time History
 const getUserTimeHistory = async (req, res, next) => {
   try {
-    const history = await getUserTimeHistoryService(
-      req.user._id
-    );
+    const history = await getUserTimeHistoryService(req.user._id);
 
     res.json({
       success: true,
@@ -114,9 +107,7 @@ const getUserTimeHistory = async (req, res, next) => {
 // Total Time
 const getTaskTotalTime = async (req, res, next) => {
   try {
-    const total = await getTaskTotalTimeService(
-      req.params.taskId
-    );
+    const total = await getTaskTotalTimeService(req.params.taskId);
 
     res.json({
       success: true,

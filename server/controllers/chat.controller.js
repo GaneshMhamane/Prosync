@@ -6,7 +6,7 @@ const {
   getChatMessagesService,
   editMessageService,
   deleteMessageService,
-} = require("../services/chat.service");
+} = require("../temp_services/chat.service");
 
 // ================= CREATE DIRECT CHAT =================
 
@@ -17,7 +17,7 @@ const createDirectChat = async (req, res, next) => {
     const chat = await createDirectChatService(
       workspaceId,
       req.user._id,
-      receiverId
+      receiverId,
     );
 
     res.status(201).json({
@@ -40,7 +40,7 @@ const createGroupChat = async (req, res, next) => {
       workspaceId,
       name,
       participants,
-      req.user._id
+      req.user._id,
     );
 
     res.status(201).json({
@@ -59,10 +59,7 @@ const getUserChats = async (req, res, next) => {
   try {
     const { workspaceId } = req.params;
 
-    const chats = await getUserChatsService(
-      workspaceId,
-      req.user._id
-    );
+    const chats = await getUserChatsService(workspaceId, req.user._id);
 
     res.status(200).json({
       success: true,
@@ -84,7 +81,7 @@ const sendMessage = async (req, res, next) => {
       chatId,
       req.user._id,
       content,
-      attachments
+      attachments,
     );
 
     res.status(201).json({
@@ -107,7 +104,7 @@ const getChatMessages = async (req, res, next) => {
     const messages = await getChatMessagesService(
       chatId,
       Number(page),
-      Number(limit)
+      Number(limit),
     );
 
     res.status(200).json({
@@ -126,11 +123,7 @@ const editMessage = async (req, res, next) => {
     const { messageId } = req.params;
     const { content } = req.body;
 
-    const message = await editMessageService(
-      messageId,
-      req.user._id,
-      content
-    );
+    const message = await editMessageService(messageId, req.user._id, content);
 
     res.status(200).json({
       success: true,
@@ -148,10 +141,7 @@ const deleteMessage = async (req, res, next) => {
   try {
     const { messageId } = req.params;
 
-    const result = await deleteMessageService(
-      messageId,
-      req.user._id
-    );
+    const result = await deleteMessageService(messageId, req.user._id);
 
     res.status(200).json({
       success: true,

@@ -3,14 +3,14 @@ const {
   deleteSubtaskService,
   updateSubtaskStatusService,
   getTaskProgressService,
-} = require("../services/subtask.service");
+} = require("../temp_services/subtask.service");
 // Create
 const createSubtask = async (req, res, next) => {
   try {
     const subtask = await createSubtaskService(
       req.params.taskId,
       req.user._id,
-      req.body
+      req.body,
     );
 
     res.status(201).json({
@@ -40,10 +40,7 @@ const getSubtasks = async (req, res, next) => {
 // Update
 const updateSubtask = async (req, res, next) => {
   try {
-    const subtask = await updateSubtaskService(
-      req.params.id,
-      req.body
-    );
+    const subtask = await updateSubtaskService(req.params.id, req.body);
 
     res.json({
       success: true,
@@ -74,7 +71,7 @@ const updateSubtaskStatus = async (req, res, next) => {
   try {
     const subtask = await updateSubtaskStatusService(
       req.params.id,
-      req.body.status
+      req.body.status,
     );
 
     res.json({
@@ -90,9 +87,7 @@ const updateSubtaskStatus = async (req, res, next) => {
 // Parent Progress
 const getTaskProgress = async (req, res, next) => {
   try {
-    const progress = await getTaskProgressService(
-      req.params.taskId
-    );
+    const progress = await getTaskProgressService(req.params.taskId);
 
     res.json({
       success: true,

@@ -8,15 +8,12 @@ const {
   completeSprintService,
   addTasksToSprintService,
   removeTaskFromSprintService,
-} = require("../services/sprint.service");
+} = require("../temp_services/sprint.service");
 
 // ================= CREATE SPRINT =================
 
 const createSprint = asyncHandler(async (req, res) => {
-  const sprint = await createSprintService(
-    req.body,
-    req.user._id
-  );
+  const sprint = await createSprintService(req.body, req.user._id);
 
   res.status(201).json({
     success: true,
@@ -28,9 +25,7 @@ const createSprint = asyncHandler(async (req, res) => {
 // ================= GET PROJECT SPRINTS =================
 
 const getProjectSprints = asyncHandler(async (req, res) => {
-  const sprints = await getProjectSprintsService(
-    req.params.projectId
-  );
+  const sprints = await getProjectSprintsService(req.params.projectId);
 
   res.status(200).json({
     success: true,
@@ -42,9 +37,7 @@ const getProjectSprints = asyncHandler(async (req, res) => {
 // ================= GET SPRINT BY ID =================
 
 const getSprintById = asyncHandler(async (req, res) => {
-  const sprint = await getSprintByIdService(
-    req.params.sprintId
-  );
+  const sprint = await getSprintByIdService(req.params.sprintId);
 
   res.status(200).json({
     success: true,
@@ -58,7 +51,7 @@ const updateSprint = asyncHandler(async (req, res) => {
   const sprint = await updateSprintService(
     req.params.sprintId,
     req.body,
-    req.user._id
+    req.user._id,
   );
 
   res.status(200).json({
@@ -71,10 +64,7 @@ const updateSprint = asyncHandler(async (req, res) => {
 // ================= START SPRINT =================
 
 const startSprint = asyncHandler(async (req, res) => {
-  const sprint = await startSprintService(
-    req.params.sprintId,
-    req.user._id
-  );
+  const sprint = await startSprintService(req.params.sprintId, req.user._id);
 
   res.status(200).json({
     success: true,
@@ -86,10 +76,7 @@ const startSprint = asyncHandler(async (req, res) => {
 // ================= COMPLETE SPRINT =================
 
 const completeSprint = asyncHandler(async (req, res) => {
-  const sprint = await completeSprintService(
-    req.params.sprintId,
-    req.user._id
-  );
+  const sprint = await completeSprintService(req.params.sprintId, req.user._id);
 
   res.status(200).json({
     success: true,
@@ -110,10 +97,7 @@ const addTasksToSprint = asyncHandler(async (req, res) => {
     });
   }
 
-  const sprint = await addTasksToSprintService(
-    req.params.sprintId,
-    taskIds
-  );
+  const sprint = await addTasksToSprintService(req.params.sprintId, taskIds);
 
   res.status(200).json({
     success: true,
@@ -127,7 +111,7 @@ const addTasksToSprint = asyncHandler(async (req, res) => {
 const removeTaskFromSprint = asyncHandler(async (req, res) => {
   const result = await removeTaskFromSprintService(
     req.params.sprintId,
-    req.params.taskId
+    req.params.taskId,
   );
 
   res.status(200).json({

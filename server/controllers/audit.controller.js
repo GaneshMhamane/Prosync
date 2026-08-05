@@ -7,7 +7,7 @@ const {
   filterAuditLogsByActionService,
   filterAuditLogsByDateService,
   deleteOldAuditLogsService,
-} = require("../services/audit.service");
+} = require("../temp_services/audit.service");
 
 // ================= CREATE AUDIT LOG =================
 
@@ -35,7 +35,7 @@ const getWorkspaceAuditLogs = async (req, res, next) => {
     const result = await getWorkspaceAuditLogsService(
       req.params.workspaceId,
       page,
-      limit
+      limit,
     );
 
     res.status(200).json({
@@ -57,7 +57,7 @@ const getUserAuditLogs = async (req, res, next) => {
     const result = await getUserAuditLogsService(
       req.params.userId,
       page,
-      limit
+      limit,
     );
 
     res.status(200).json({
@@ -73,9 +73,7 @@ const getUserAuditLogs = async (req, res, next) => {
 
 const getProjectAuditLogs = async (req, res, next) => {
   try {
-    const logs = await getProjectAuditLogsService(
-      req.params.projectId
-    );
+    const logs = await getProjectAuditLogsService(req.params.projectId);
 
     res.status(200).json({
       success: true,
@@ -92,7 +90,7 @@ const getProjectAuditLogs = async (req, res, next) => {
 const getOrganizationAuditLogs = async (req, res, next) => {
   try {
     const logs = await getOrganizationAuditLogsService(
-      req.params.organizationId
+      req.params.organizationId,
     );
 
     res.status(200).json({
@@ -111,7 +109,7 @@ const filterAuditLogsByAction = async (req, res, next) => {
   try {
     const logs = await filterAuditLogsByActionService(
       req.params.workspaceId,
-      req.query.action
+      req.query.action,
     );
 
     res.status(200).json({
@@ -133,7 +131,7 @@ const filterAuditLogsByDate = async (req, res, next) => {
     const logs = await filterAuditLogsByDateService(
       req.params.workspaceId,
       startDate,
-      endDate
+      endDate,
     );
 
     res.status(200).json({

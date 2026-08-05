@@ -2,14 +2,14 @@ const {
   getWorkspaceActivitiesService,
   getProjectActivitiesService,
   getTaskActivitiesService,
-} = require("../services/activity.service");
+} = require("../temp_services/activity.service");
 
 // ================= GET WORKSPACE ACTIVITIES =================
 
 const getWorkspaceActivities = async (req, res, next) => {
   try {
     const activities = await getWorkspaceActivitiesService(
-      req.params.workspaceId
+      req.params.workspaceId,
     );
 
     res.status(200).json({
@@ -26,9 +26,7 @@ const getWorkspaceActivities = async (req, res, next) => {
 
 const getProjectActivities = async (req, res, next) => {
   try {
-    const activities = await getProjectActivitiesService(
-      req.params.projectId
-    );
+    const activities = await getProjectActivitiesService(req.params.projectId);
 
     res.status(200).json({
       success: true,
@@ -44,9 +42,7 @@ const getProjectActivities = async (req, res, next) => {
 
 const getTaskActivities = async (req, res, next) => {
   try {
-    const activities = await getTaskActivitiesService(
-      req.params.taskId
-    );
+    const activities = await getTaskActivitiesService(req.params.taskId);
 
     res.status(200).json({
       success: true,

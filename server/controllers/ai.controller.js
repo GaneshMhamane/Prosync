@@ -2,7 +2,7 @@ const {
   generateAIResponse,
   getAIHistoryService,
   deleteAIHistoryService,
-} = require("../services/ai.service");
+} = require("../temp_services/ai.service");
 
 // ================= DESCRIPTION =================
 
@@ -16,7 +16,7 @@ const generateDescription = async (req, res, next) => {
       taskId,
       prompt,
       "DESCRIPTION",
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -41,7 +41,7 @@ const generateSubtasks = async (req, res, next) => {
       taskId,
       prompt,
       "SUBTASKS",
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -66,7 +66,7 @@ const generateSummary = async (req, res, next) => {
       taskId,
       prompt,
       "SUMMARY",
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -91,7 +91,7 @@ const generatePriority = async (req, res, next) => {
       taskId,
       prompt,
       "PRIORITY",
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -116,7 +116,7 @@ const generateEstimate = async (req, res, next) => {
       taskId,
       prompt,
       "ESTIMATION",
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -141,7 +141,7 @@ const generateSprintPlan = async (req, res, next) => {
       taskId,
       prompt,
       "SPRINT_PLAN",
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -166,7 +166,7 @@ const generateBugAnalysis = async (req, res, next) => {
       taskId,
       prompt,
       "BUG_ANALYSIS",
-      req.user._id
+      req.user._id,
     );
 
     res.status(200).json({
@@ -183,9 +183,7 @@ const generateBugAnalysis = async (req, res, next) => {
 
 const getAIHistory = async (req, res, next) => {
   try {
-    const history = await getAIHistoryService(
-      req.params.workspaceId
-    );
+    const history = await getAIHistoryService(req.params.workspaceId);
 
     res.status(200).json({
       success: true,
@@ -201,9 +199,7 @@ const getAIHistory = async (req, res, next) => {
 
 const deleteAIHistory = async (req, res, next) => {
   try {
-    const result = await deleteAIHistoryService(
-      req.params.id
-    );
+    const result = await deleteAIHistoryService(req.params.id);
 
     res.status(200).json({
       success: true,

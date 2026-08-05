@@ -3,15 +3,13 @@ const {
   taskStatusReportService,
   projectProgressReportService,
   recentTasksReportService,
-} = require("../services/report.service");
+} = require("../temp_services/report.service");
 
 // ================= DASHBOARD =================
 
 const dashboardReport = async (req, res, next) => {
   try {
-    const report = await dashboardReportService(
-      req.user._id
-    );
+    const report = await dashboardReportService(req.user._id);
 
     res.status(200).json({
       success: true,
@@ -24,16 +22,9 @@ const dashboardReport = async (req, res, next) => {
 
 // ================= TASK STATUS =================
 
-const taskStatusReport = async (
-  req,
-  res,
-  next
-) => {
+const taskStatusReport = async (req, res, next) => {
   try {
-    const report =
-      await taskStatusReportService(
-        req.user._id
-      );
+    const report = await taskStatusReportService(req.user._id);
 
     res.status(200).json({
       success: true,
@@ -46,14 +37,9 @@ const taskStatusReport = async (
 
 // ================= PROJECT PROGRESS =================
 
-const projectProgressReport = async (
-  req,
-  res,
-  next
-) => {
+const projectProgressReport = async (req, res, next) => {
   try {
-    const report =
-      await projectProgressReportService();
+    const report = await projectProgressReportService();
 
     res.status(200).json({
       success: true,
@@ -66,16 +52,9 @@ const projectProgressReport = async (
 
 // ================= RECENT TASKS =================
 
-const recentTasksReport = async (
-  req,
-  res,
-  next
-) => {
+const recentTasksReport = async (req, res, next) => {
   try {
-    const report =
-      await recentTasksReportService(
-        req.user._id
-      );
+    const report = await recentTasksReportService(req.user._id);
 
     res.status(200).json({
       success: true,

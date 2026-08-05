@@ -4,7 +4,7 @@ const {
   getTaskByIdService,
   updateTaskService,
   archiveTaskService,
-} = require("../services/task.service");
+} = require("../temp_services/task.service");
 
 // ================= CREATE TASK =================
 
@@ -13,30 +13,21 @@ const createTask = async (req, res, next) => {
     const task = await createTaskService(req.body, req.user._id);
 
     // ================= SOCKET EVENT =================
-const { getIO } = require("../socketManager");
+    const { getIO } = require("../socketManager");
 
-const io = getIO();
+    const io = getIO();
 
     if (io) {
       if (task.workspace) {
-        io.to(`workspace:${task.workspace}`).emit(
-          "task:created",
-          task
-        );
+        io.to(`workspace:${task.workspace}`).emit("task:created", task);
       }
 
       if (task.project) {
-        io.to(`project:${task.project}`).emit(
-          "project:task-created",
-          task
-        );
+        io.to(`project:${task.project}`).emit("project:task-created", task);
       }
 
       if (task.board) {
-        io.to(`board:${task.board}`).emit(
-          "board:task-created",
-          task
-        );
+        io.to(`board:${task.board}`).emit("board:task-created", task);
       }
     }
 
@@ -85,45 +76,29 @@ const getTaskById = async (req, res, next) => {
 
 const updateTask = async (req, res, next) => {
   try {
-    const task = await updateTaskService(
-      req.params.id,
-      req.body,
-      req.user._id
-    );
+    const task = await updateTaskService(req.params.id, req.body, req.user._id);
 
     // ================= SOCKET EVENT =================
 
-   const { getIO } = require("../socketManager");
+    const { getIO } = require("../socketManager");
 
-const io = getIO();
+    const io = getIO();
 
     if (io) {
       if (task.workspace) {
-        io.to(`workspace:${task.workspace}`).emit(
-          "task:updated",
-          task
-        );
+        io.to(`workspace:${task.workspace}`).emit("task:updated", task);
       }
 
       if (task.project) {
-        io.to(`project:${task.project}`).emit(
-          "project:task-updated",
-          task
-        );
+        io.to(`project:${task.project}`).emit("project:task-updated", task);
       }
 
       if (task.board) {
-        io.to(`board:${task.board}`).emit(
-          "board:task-updated",
-          task
-        );
+        io.to(`board:${task.board}`).emit("board:task-updated", task);
       }
 
       if (task.status) {
-        io.to(`board:${task.board}`).emit(
-          "board:task-moved",
-          task
-        );
+        io.to(`board:${task.board}`).emit("board:task-moved", task);
       }
     }
 
@@ -141,35 +116,23 @@ const io = getIO();
 
 const archiveTask = async (req, res, next) => {
   try {
-    const task = await archiveTaskService(
-      req.params.id,
-      req.user._id
-    );
+    const task = await archiveTaskService(req.params.id, req.user._id);
 
     // ================= SOCKET EVENT =================
-const { getIO } = require("../socketManager");
+    const { getIO } = require("../socketManager");
 
-const io = getIO();
+    const io = getIO();
     if (io && task) {
       if (task.workspace) {
-        io.to(`workspace:${task.workspace}`).emit(
-          "task:archived",
-          task
-        );
+        io.to(`workspace:${task.workspace}`).emit("task:archived", task);
       }
 
       if (task.project) {
-        io.to(`project:${task.project}`).emit(
-          "project:task-archived",
-          task
-        );
+        io.to(`project:${task.project}`).emit("project:task-archived", task);
       }
 
       if (task.board) {
-        io.to(`board:${task.board}`).emit(
-          "board:task-archived",
-          task
-        );
+        io.to(`board:${task.board}`).emit("board:task-archived", task);
       }
     }
 
